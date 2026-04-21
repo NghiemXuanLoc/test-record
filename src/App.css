@@ -1,0 +1,86 @@
+.recorder-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.recorder-card {
+  width: min(560px, 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, var(--bg), var(--social-bg));
+  box-shadow: var(--shadow);
+}
+
+.subtitle {
+  margin-top: -8px;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font: 600 16px/1.2 var(--sans);
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-stop {
+  border-color: rgba(255, 98, 130, 0.6);
+  background: rgba(255, 98, 130, 0.14);
+}
+
+.status {
+  margin: 18px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--social-bg);
+}
+
+.preview {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.preview audio {
+  width: 100%;
+}
+
+.hint {
+  margin-top: 14px;
+  font-size: 14px;
+  opacity: 0.8;
+  word-break: break-all;
+}
+
+@media (max-width: 680px) {
+  .recorder-page {
+    padding: 14px;
+  }
+
+  .recorder-card {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  .btn {
+    flex: 1 1 100%;
+  }
+}
